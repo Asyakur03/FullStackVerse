@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "293990945214",
+    "project_id": "absensi-koordinat",
+    "storage_bucket": "absensi-koordinat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293990945214:android:4a1ed8aa16d37baed769ef",
+        "android_client_info": {
+          "package_name": "com.example.aplikasiabsensidengankoordinat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUP0qhxKNQqJqe-n4VoTioxKjExpXt-as"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293990945214:android:59b84a1f2f884a75d769ef",
+        "android_client_info": {
+          "package_name": "com.example.nabawiproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUP0qhxKNQqJqe-n4VoTioxKjExpXt-as"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
